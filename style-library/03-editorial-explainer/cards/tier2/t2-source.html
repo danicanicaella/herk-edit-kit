@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Editorial source card</title>
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+  .src{position:absolute;left:65px;right:65px;top:352px;height:268px;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+  .src img{position:absolute;left:0;top:0;width:950px}
+  .hl{position:absolute;left:40px;top:120px;width:600px;height:34px;background:rgba(233,40,40,.3);border-bottom:3px solid var(--ee-accent);transform-origin:0 50%}
+  .stamp{position:absolute;right:70px;top:574px;transform:rotate(-9deg);border:6px solid var(--ee-accent);border-radius:10px;padding:6px 18px 4px;color:var(--ee-accent);font:66px/.9 var(--ee-display);background:rgba(255,255,255,.55)}
+</style></head><body>
+<div id="card" data-composition-id="ee-source" data-start="0" data-duration="4" data-width="1080" data-height="1920">
+  <div class="src"><img data-slot="screenshot" alt="" src=""><i class="hl" data-slot="highlight"></i></div>
+  <div class="stamp" data-slot="stamp">OFFICIAL</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.from('.src', { y: -24, opacity: 0, duration: 0.28, ease: 'power4.out' }, 0)
+    .from('.stamp', { scale: 2.3, opacity: 0, duration: 0.16, ease: 'power4.in' }, 0.35)
+    .from('.hl', { scaleX: 0, duration: 0.32, ease: 'power4.out' }, 0.8);
+  window.__timelines = { 'ee-source': tl };
+</script></body></html>

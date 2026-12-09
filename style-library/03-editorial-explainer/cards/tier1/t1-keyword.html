@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Editorial keyword card</title>
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+  .lead{position:absolute;left:90px;right:90px;top:360px;text-align:center;font:italic 54px/1.1 var(--ee-serif);color:var(--ee-caption);text-shadow:0 2px 4px rgba(0,0,0,.8)}
+  .kw{position:absolute;left:90px;right:90px;top:430px;text-align:center;font:150px/.88 var(--ee-display);color:var(--ee-headline);letter-spacing:1px}
+</style></head><body>
+<div id="card" data-composition-id="ee-keyword" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+  <div class="lead" data-slot="lead">This isn't about being</div>
+  <div class="kw" data-slot="keyword">ANTISOCIAL</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.from('.lead', { opacity: 0, y: 10, duration: 0.25, ease: 'power2.out' }, 0)
+    .from('.kw', { opacity: 0, scale: 0.85, duration: 0.32, ease: 'back.out(1.6)' }, 0.15);
+  window.__timelines = { 'ee-keyword': tl };
+</script></body></html>

@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/style-library/build-registry.mjs",
-  "styleCount": 2,
-  "cardCount": 406,
+  "styleCount": 3,
+  "cardCount": 408,
   "tiers": [
     "tier1",
     "tier2",
@@ -8593,6 +8593,63 @@
             "mp4": "02-kallaway/preview/kallaway.t2.label.warning.mp4",
             "poster": "02-kallaway/preview/kallaway.t2.label.warning.png"
           }
+        }
+      ]
+    },
+    {
+      "id": "editorial-explainer",
+      "number": "03",
+      "name": "Style 1 · Editorial Explainer",
+      "status": "draft",
+      "folder": "03-editorial-explainer",
+      "inspiration": "The owner's Style 1 reference reel (style-references/style_1): talking head + paper diagram world, giant burgundy condensed keywords, italic serif captions.",
+      "palette": {
+        "bg": "#F7F7F7",
+        "fg": "#111111",
+        "accent": "#E92828",
+        "headline": "#8A1208",
+        "title": "#9B1B14",
+        "notes": "Mirrored in tokens.css (--ee-*)."
+      },
+      "fonts": {
+        "display": "Anton",
+        "body": "Instrument Serif",
+        "mono": "Instrument Serif"
+      },
+      "cardCount": 2,
+      "cards": [
+        {
+          "id": "editorial-explainer.t1.keyword",
+          "style": "editorial-explainer",
+          "tier": "tier1",
+          "purpose": "keyword",
+          "file": "03-editorial-explainer/cards/tier1/t1-keyword.html",
+          "slots": [
+            "lead",
+            "keyword"
+          ],
+          "duration": {
+            "min": 1.2,
+            "max": 3
+          },
+          "preview": null
+        },
+        {
+          "id": "editorial-explainer.t2.source",
+          "style": "editorial-explainer",
+          "tier": "tier2",
+          "purpose": "source",
+          "file": "03-editorial-explainer/cards/tier2/t2-source.html",
+          "slots": [
+            "screenshot",
+            "highlight",
+            "stamp"
+          ],
+          "duration": {
+            "min": 3,
+            "max": 18
+          },
+          "preview": null
         }
       ]
     }

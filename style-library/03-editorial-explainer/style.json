@@ -1,0 +1,73 @@
+{
+ "$schema": "../registry.schema.json",
+ "id": "editorial-explainer",
+ "name": "Style 1 \u00b7 Editorial Explainer",
+ "number": "03",
+ "status": "draft",
+ "inspiration": "The owner's Style 1 reference reel (style-references/style_1): talking head + paper diagram world, giant burgundy condensed keywords, italic serif captions.",
+ "summary": "Calm editorial explainer for talking-head reels: keyword payoffs over the speaker, paper diagrams, sourced article cards with a red stamp.",
+ "palette": {
+  "bg": "#F7F7F7",
+  "fg": "#111111",
+  "accent": "#E92828",
+  "headline": "#8A1208",
+  "title": "#9B1B14",
+  "notes": "Mirrored in tokens.css (--ee-*)."
+ },
+ "fonts": {
+  "display": "Anton",
+  "body": "Instrument Serif",
+  "mono": "Instrument Serif"
+ },
+ "motion": "Calm pop-ins back.out(1.6) 0.25-0.35 s; sharp-but-clean power4 for source cards and stamps.",
+ "transitions": "Hard cuts between blocks; white panel wipes inside the paper world.",
+ "cards": [
+  {
+   "id": "editorial-explainer.t1.keyword",
+   "tier": "tier1",
+   "purpose": "keyword",
+   "file": "cards/tier1/t1-keyword.html",
+   "slots": [
+    {
+     "name": "lead",
+     "type": "text",
+     "maxChars": 36
+    },
+    {
+     "name": "keyword",
+     "type": "text",
+     "maxChars": 16
+    }
+   ],
+   "duration": {
+    "min": 1.2,
+    "max": 3
+   }
+  },
+  {
+   "id": "editorial-explainer.t2.source",
+   "tier": "tier2",
+   "purpose": "source",
+   "file": "cards/tier2/t2-source.html",
+   "slots": [
+    {
+     "name": "screenshot",
+     "type": "image"
+    },
+    {
+     "name": "highlight",
+     "type": "rect"
+    },
+    {
+     "name": "stamp",
+     "type": "text",
+     "maxChars": 10
+    }
+   ],
+   "duration": {
+    "min": 3,
+    "max": 18
+   }
+  }
+ ]
+}

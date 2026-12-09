@@ -1,0 +1,16 @@
+/* Style 1 · Editorial Explainer — tokens (from style-references/style_1/STYLE.md + the reference reel). */
+:root {
+  --ee-paper: #F7F7F7;      /* diagram background, faint grain */
+  --ee-ink: #111111;        /* people dots, outlines, body text */
+  --ee-headline: #8A1208;   /* giant condensed keywords, theory titles */
+  --ee-title: #9B1B14;      /* opening title above the head (burgundy) */
+  --ee-accent: #E92828;     /* "You" node, pills, lines, stamps */
+  --ee-blush: #F6C9C9;      /* soft pills, highlighted zones */
+  --ee-tan: #946B41;        /* name plates, warm secondary objects */
+  --ee-grey: #BDBDBD;       /* lost / faded people */
+  --ee-caption: #FFFFFF;    /* captions over footage, soft shadow */
+  --ee-display: "Anton", "Impact", sans-serif;
+  --ee-serif: "Instrument Serif", "Georgia", serif;
+  --ee-ease-pop: back.out(1.6);
+  --ee-ease-sharp: power4.out;
+}
