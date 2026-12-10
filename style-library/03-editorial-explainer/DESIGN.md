@@ -25,7 +25,7 @@ network diagrams 52-62 s, keyword payoffs + series card 64-78 s.
 ## Owner preferences learned across reels (apply by default)
 - Text never over a face; keep inside Meta's Reels safe zone (top 14%, bottom 35%, sides 6%); track faces per shot.
 - Bold text burgundy; captions white, no background; intentional short lines, not wordy.
-- Keep the original colour: convert iPhone HDR (HLG) clips with the HLG backward-compatible conversion (primaries/matrix BT.2020 -> BT.709 only, no tone curve): `zscale=pin=bt2020:p=bt709:min=bt2020nc:m=bt709:tin=bt709:t=bt709:rin=tv:r=tv`. Do NOT use tonemap=mobius (turned skin orange; owner rejected it, Reel 14). Colour-manage photos (Display P3 -> sRGB). No filters.
+- Keep the original raw footage untouched (owner rule): composite on the raw iPhone HDR (HLG) files directly. HyperFrames renders the graphics as a transparent layer (`--format mov`, page background transparent, video hidden); ffmpeg picks the kept frames from the raw HEVC and lays the graphics on top (sRGB -> HLG, white at about the scene's whites, alpha taken from the original layer), then encodes HEVC Main10 with HLG tags. No tone-mapping, no SDR conversion, no filters (reel-v14 build/compose_hdr.py). Colour-manage photos (Display P3 -> sRGB).
 - Never clip soft word endings: follow tails to near-silence before a cut; re-transcribe trimmed joins to confirm.
 - When a figure is quoted, find the public source, screenshot it, highlight the spoken line, red stamp, sharp clean motion.
 
