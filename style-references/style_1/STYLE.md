@@ -111,7 +111,7 @@ panel slides down over the top of the frame and expands.
 ## Sound
 
 - Spoken voice is the lead and is always clear.
-- Light music bed under the whole piece, well below the voice.
+- No background music (owner rule: always remove it). Voice plus sound effects only; the reference video's music bed is not copied.
 - A short transition sound on diagram element entries (see the standing preference below: never the pop); a gentle whoosh on wipes.
 
 **Standing user preference (sound):** never use the HeyGen "pop" (id 3f7016321284f57b, "a single, brief, resonant

@@ -19,7 +19,7 @@ network diagrams 52-62 s, keyword payoffs + series card 64-78 s.
 - Pop-in 0.25-0.35 s back.out(1.6); sharp-but-clean source cards use power4 (no bounce); removals fade to grey.
 
 ## Sound
-- Voice leads; light bed well under it (owner often prefers no music: ask/offer). Quick sweeps on entries; whoosh on wipes;
+- Voice leads. NO background music, ever (owner rule): mix with NO_MUSIC=1; sound effects only. Quick sweeps on entries; whoosh on wipes;
   thud on stamps. Never the HeyGen "pop" (id 3f7016321284f57b).
 
 ## Owner preferences learned across reels (apply by default)
