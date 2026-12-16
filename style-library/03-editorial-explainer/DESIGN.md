@@ -12,10 +12,10 @@ network diagrams 52-62 s, keyword payoffs + series card 64-78 s.
 - Palette: see tokens.css. Never more than the two type families.
 
 ## Hook (owner choice, saved from Reel 15)
-- Default opening hook: big condensed red type (Anton, `--ee-hook` #C3161C, leading .84, letter-spacing -1) straight on the footage,
-  NO tag boxes, left-aligned at x 65, top 300; small white italic serif kicker above it (56 px, soft shadow), like
+- Default opening hook: condensed red type (Anton, `--ee-hook` #C3161C, leading .95, letter-spacing .5 px, light shadow) straight on
+  the footage, NO tag boxes, left-aligned at x 65, top 300; small white italic serif kicker above it (46 px, soft shadow), like
   "This isn't about being" over "ANTISOCIAL". Card: `cards/tier1/t1-hook.html`.
-- Two lines at up to 150 px, one line up to 170 px, fitted to 950 px. It must clear the head (check snapshots when she leans in); drop
+- Size (owner: "not too big, make it clean"): two lines at up to 112 px with a 6 px gap (lines never touch), one line up to 124 px. It must clear the head (check snapshots when she leans in); drop
   any footer label that lands on hair.
 - Each big line slams in on its spoken word (scale 1.6 -> 1, power4.out 0.24 s, origin left), impact on the first, whoosh on the
   next; slow push (1 -> 1.035) while it holds; captions are hidden while the hook shows. Use the same look for the CTA
