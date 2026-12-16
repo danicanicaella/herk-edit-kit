@@ -11,6 +11,18 @@ network diagrams 52-62 s, keyword payoffs + series card 64-78 s.
 - Paper scenes: off-white, red "You" pill, black people dots, dashed/solid lines, small italic pills, built on the spoken word.
 - Palette: see tokens.css. Never more than the two type families.
 
+## Hook (owner choice, saved from Reel 15)
+- Default opening hook: big condensed red type (Anton, `--ee-hook` #C3161C, leading .84, letter-spacing -1) straight on the footage,
+  NO tag boxes, left-aligned at x 65, top 300; small white italic serif kicker above it (56 px, soft shadow), like
+  "This isn't about being" over "ANTISOCIAL". Card: `cards/tier1/t1-hook.html`.
+- Two lines at up to 150 px, one line up to 170 px, fitted to 950 px. It must clear the head (check snapshots when she leans in); drop
+  any footer label that lands on hair.
+- Each big line slams in on its spoken word (scale 1.6 -> 1, power4.out 0.24 s, origin left), impact on the first, whoosh on the
+  next; slow push (1 -> 1.035) while it holds; captions are hidden while the hook shows. Use the same look for the CTA
+  ("Comment the word" + "AFFORD"), then settle into a compact red tag with captions under it.
+- Mid-video motion that worked with it (Reel 15): count-up numbers, item pills popping on each spoken word, a budget-bar split,
+  and a full-screen paper takeover (stacked two-tone title, illustrated jar, red pills) for the key metaphor.
+
 ## Captions
 - Word-by-word build, one short phrase at a time, white italic serif with a soft shadow, no background box (owner preference).
 - Keyword mode: giant red condensed keyword with small italic lead-in.
@@ -30,5 +42,6 @@ network diagrams 52-62 s, keyword payoffs + series card 64-78 s.
 - When a figure is quoted, find the public source, screenshot it, highlight the spoken line, red stamp, sharp clean motion.
 
 ## Cards
+- `cards/tier1/t1-hook.html`: opening/CTA hook, big red condensed lines + white italic kicker, no boxes.
 - `cards/tier1/t1-keyword.html`: giant burgundy keyword + italic lead-in over footage.
 - `cards/tier2/t2-source.html`: article screenshot card, red marker highlight, red stamp.

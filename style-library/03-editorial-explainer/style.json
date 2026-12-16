@@ -12,7 +12,8 @@
   "accent": "#E92828",
   "headline": "#8A1208",
   "title": "#9B1B14",
-  "notes": "Mirrored in tokens.css (--ee-*)."
+  "notes": "Mirrored in tokens.css (--ee-*).",
+  "hook": "#C3161C"
  },
  "fonts": {
   "display": "Anton",
@@ -22,6 +23,33 @@
  "motion": "Calm pop-ins back.out(1.6) 0.25-0.35 s; sharp-but-clean power4 for source cards and stamps.",
  "transitions": "Hard cuts between blocks; white panel wipes inside the paper world.",
  "cards": [
+  {
+   "id": "editorial-explainer.t1.hook",
+   "tier": "tier1",
+   "purpose": "hook",
+   "file": "cards/tier1/t1-hook.html",
+   "slots": [
+    {
+     "name": "kicker",
+     "type": "text",
+     "maxChars": 32
+    },
+    {
+     "name": "line1",
+     "type": "text",
+     "maxChars": 14
+    },
+    {
+     "name": "line2",
+     "type": "text",
+     "maxChars": 16
+    }
+   ],
+   "duration": {
+    "min": 1.5,
+    "max": 5
+   }
+  },
   {
    "id": "editorial-explainer.t1.keyword",
    "tier": "tier1",

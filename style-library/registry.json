@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/style-library/build-registry.mjs",
   "styleCount": 3,
-  "cardCount": 408,
+  "cardCount": 409,
   "tiers": [
     "tier1",
     "tier2",
@@ -8609,15 +8609,33 @@
         "accent": "#E92828",
         "headline": "#8A1208",
         "title": "#9B1B14",
-        "notes": "Mirrored in tokens.css (--ee-*)."
+        "notes": "Mirrored in tokens.css (--ee-*).",
+        "hook": "#C3161C"
       },
       "fonts": {
         "display": "Anton",
         "body": "Instrument Serif",
         "mono": "Instrument Serif"
       },
-      "cardCount": 2,
+      "cardCount": 3,
       "cards": [
+        {
+          "id": "editorial-explainer.t1.hook",
+          "style": "editorial-explainer",
+          "tier": "tier1",
+          "purpose": "hook",
+          "file": "03-editorial-explainer/cards/tier1/t1-hook.html",
+          "slots": [
+            "kicker",
+            "line1",
+            "line2"
+          ],
+          "duration": {
+            "min": 1.5,
+            "max": 5
+          },
+          "preview": null
+        },
         {
           "id": "editorial-explainer.t1.keyword",
           "style": "editorial-explainer",

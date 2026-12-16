@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Editorial hook card</title>
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  /* Owner's hook look (Reel 15): big condensed red type straight on the footage, no boxes, tight leading,
+     small white italic serif kicker above. Left-aligned at the safe-zone edge, top 300 px; must clear the head. */
+  html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+  .hook{position:absolute;left:65px;right:65px;top:300px}
+  .hw{transform-origin:0 0}
+  .kick{font:italic 56px/1.1 var(--ee-serif);color:var(--ee-caption);margin:0 0 4px 6px;text-shadow:0 2px 4px rgba(0,0,0,.85),0 0 18px rgba(0,0,0,.6)}
+  .big span{display:inline-block;font-family:var(--ee-display);font-size:150px;line-height:.84;color:var(--ee-hook);letter-spacing:-1px;white-space:nowrap;text-shadow:0 3px 14px rgba(0,0,0,.28)}
+</style></head><body>
+<div id="card" data-composition-id="ee-hook" data-start="0" data-duration="3.2" data-width="1080" data-height="1920">
+  <div class="hook"><div class="hw">
+    <div class="kick" data-slot="kicker">I've watched buyers get</div>
+    <div class="big" id="l0"><span data-slot="line1">APPROVED…</span></div>
+    <div class="big" id="l1"><span data-slot="line2">THEN REGRET IT</span></div>
+  </div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+  // each big line slams in on its spoken word (impact on the first, whoosh on the next); slow push while it holds
+  const tl = gsap.timeline({ paused: true });
+  tl.from('.kick', { opacity: 0, x: -24, duration: 0.25, ease: 'power3.out' }, 0.02)
+    .from('#l0 span', { scale: 1.6, opacity: 0, transformOrigin: '0% 60%', duration: 0.24, ease: 'power4.out' }, 0.05)
+    .from('#l1 span', { scale: 1.6, opacity: 0, transformOrigin: '0% 60%', duration: 0.24, ease: 'power4.out' }, 1.9)
+    .fromTo('.hw', { scale: 1 }, { scale: 1.035, duration: 3.2, ease: 'none' }, 0)
+    .to('.hw', { opacity: 0, y: -14, duration: 0.14, ease: 'power2.in' }, 3.0)
+    .set('.hw', { opacity: 0 }, 3.15);
+  window.__timelines = { 'ee-hook': tl };
+</script></body></html>
